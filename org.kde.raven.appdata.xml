@@ -43,6 +43,7 @@
   <name xml:lang="tr">Posta</name>
   <name xml:lang="ug">خەت</name>
   <name xml:lang="uk">Пошта</name>
+  <name xml:lang="uz">Elektron poçta</name>
   <name xml:lang="zh-TW">郵件</name>
   <summary>Send and receive email</summary>
   <summary xml:lang="ar">إرسال واستقبال البريد الإلكتروني</summary>
@@ -82,6 +83,7 @@
   <summary xml:lang="tr">E-posta gönderin ve alın</summary>
   <summary xml:lang="ug">ئېلخەت يوللاپ ۋە قوبۇللايدۇ</summary>
   <summary xml:lang="uk">Надсилання та одержання пошти</summary>
+  <summary xml:lang="uz">E-poçta yuboriş va qabul qiliş</summary>
   <summary xml:lang="zh-TW">傳送和接收文字電子郵件</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
@@ -127,6 +129,7 @@
     <p xml:lang="tr">Akonadi tabanlı, Plasma için bir e-posta istemcisi.</p>
     <p xml:lang="ug">Akonadi ئاساسىدىكى Plasma ئېلخەت خېرىدارى.</p>
     <p xml:lang="uk">Клієнт електронної пошти для Плазми, засновано на Akonadi.</p>
+    <p xml:lang="uz">Akonadi asosidagi Plasma uçun e-poçta mijozi.</p>
     <p xml:lang="zh-TW">一個 Plasma 用的電子郵件用戶端，基於 Akonadi。</p>
   </description>
   <launchable type="desktop-id">org.kde.raven.desktop</launchable>
